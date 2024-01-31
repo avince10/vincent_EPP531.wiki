@@ -1,1 +1,1 @@
-Welcome to the vincent_EPP531 wiki!
+|Welcome to the vincent_EPP531 wiki!|
