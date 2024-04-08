@@ -5,6 +5,7 @@
 
      return to directory, mkdir Commandline_Lab
 3. Change into the directory you just created.
+
       cd Commandline_Lab
 4. Check the contents of the directory.
 
@@ -19,6 +20,7 @@
 
      enter
 7. Rename the file to "Myfile_1.txt".
+
      mv Text_1.txt Myfile_1.txt
 8. Export the file from Sphinx to your Local computer.
 
@@ -27,6 +29,8 @@
 10. Import the file "Myfile_1.txt" from local to Sphinx.
 11. Download the data onto your computer. [Data](https://drive.google.com/drive/folders/16h_3oraFxa86hLOPIledpJvVLznD1qlj?usp=sharing)
 12. Import the folder to the current working directory.
+
+      scp -r Data/ avince10@sphinx.ag.utk.edu:/pickett_sphinx/projects/EPP531_AGA/avince10/Commandline_Lab
 13. count the number of files in the folder.
 14. Peek into the file named "mgGenes.txt".
 15. Count the number of genes in the file "mgGenes.txt".
