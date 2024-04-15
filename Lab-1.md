@@ -41,8 +41,11 @@
      less mgGenes.txt
 15. Count the number of genes in the file "mgGenes.txt".
 
-     
+     wc mgGenes.txt
+       525
 16. List the first 10 and last 10 lines of file "mgGenes.txt".
+
+     
 17. Count the no. of genes on positive strand in "mgGenes.txt".
 18. Count the no. of genes on negative strand in "mgGenes.txt".
 19. Compare it to the number of gene.
