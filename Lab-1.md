@@ -32,8 +32,16 @@
 
       scp -r Data/ avince10@sphinx.ag.utk.edu:/pickett_sphinx/projects/EPP531_AGA/avince10/Commandline_Lab
 13. count the number of files in the folder.
+
+     cd Data
+     ls -l
+     total 788
 14. Peek into the file named "mgGenes.txt".
+    
+     less mgGenes.txt
 15. Count the number of genes in the file "mgGenes.txt".
+
+     
 16. List the first 10 and last 10 lines of file "mgGenes.txt".
 17. Count the no. of genes on positive strand in "mgGenes.txt".
 18. Count the no. of genes on negative strand in "mgGenes.txt".
