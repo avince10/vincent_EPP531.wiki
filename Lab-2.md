@@ -25,9 +25,15 @@ https://www.arabidopsis.org/download_files/Sequences/Araport11_blastsets/Araport
     wget https://www.arabidopsis.org/download_files/Sequences/Araport11_blastsets/Araport11_pep_20220914.gz
 Introduction to Blast.
 6. Loading the program "Blast"
+
+     conda install bioconda/label/cf201901::blast
 Download the Zebrafish protein sequences.
 curl -o zebrafish.1.protein.faa.gz -L https://osf.io/68mgf/download
 7. Make database for blast.
+
+    makeblastdb -in zebrafish.1.protein.faa -dbtype prot
 8. Run blast to compare "mgProteome.fasta" peptide sequence to Zebrafish database.
+  
+     blastp -query mgProteome.fasta -db zebrafish.1.protein.faa
 9. Discuss the results.
 10. Run the same commands using program "Diamond".
