@@ -45,14 +45,31 @@
        525
 16. List the first 10 and last 10 lines of file "mgGenes.txt".
 
+    head mgGenes.txt
+    tail mgGenes.txt
      
 17. Count the no. of genes on positive strand in "mgGenes.txt".
+
+    grep '+' mgGenes.txt | wc -l
 18. Count the no. of genes on negative strand in "mgGenes.txt".
+
+    grep '-' mgGenes.txt | wc -l
 19. Compare it to the number of gene.
 20. Find the flaw.
+
+    sed -n 250p mgGenes.txt
+MG_228 274653 275135 +     dhfR
 21. Edit the file "mgGenes.txt". in the text editor and repeat step 17 & 18 and count the number of genes again.
 22. Extract the "+" genes excluding the gene names into new file "Plus_genes.txt".
+
+    grep '+' mgGenes.txt > Plus_genes.txt
 23. Extract the "-" genes excluding the gene names into new file "Minus_genes.txt".
+
+     grep '-' mgGenes.txt > Minus_genes.txt
 24. Count the number of genes again in both the files.
 25. Extract line 250 from the file "mgGenes.txt".
+
+    sed -n 250p mgGenes.txt > line250.txt
 26. Exit the screen.
+
+    ctrl x
