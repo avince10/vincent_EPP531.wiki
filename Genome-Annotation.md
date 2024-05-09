@@ -42,7 +42,9 @@ done
 Merge all the fastq files in their respective pairs and compress them.
 
 cat SRR1909126.fastq SRR1909127.fastq SRR957672.fastq > redbudmerged.fastq
+
 gzip redbudmerged.fastq
+
 6. STAR index the masked genome
 Copy/softlink your masked genome to current directory
 
@@ -54,6 +56,7 @@ STAR \
         --genomeSAindexNbases 13 \
         --genomeFastaFiles Redbud_Ragtag_Salsa_Hap2.masked.fasta \
         --runThreadN 3
+
 7. STAR Mapping RNAseq Data
 STAR \
         --genomeDir Hap1 \
